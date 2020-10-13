@@ -8,7 +8,7 @@
 
 1.0 Framework Introduction 
 
-2. 0 Framework Basics 
+2.0 Framework Basics 
 
 3.0 How to Use the Framework 
 
