@@ -18,12 +18,6 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
 
     </td>
     <td>
-    
-    </td>
-    <td>
-
-    </td>
-    <td>
   
     </td>
     <td>
@@ -59,7 +53,7 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
     <td colspan="2">
       A new section on self- assessment
     </td>
-    <td colspan="6">
+    <td colspan="4">
       Added Section 4.0 Self-Assessing Cybersecurity Risk with the Framework to explain how the Framework can be used by organizations to understand and assess their cybersecurity risk, including the use of measurements.
     </td>
   </tr>
@@ -67,7 +61,7 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
     <td colspan="2">
       Greatly expanded explanation of using Framework for Cyber Supply Chain Risk Management purposes
     </td>
-    <td colspan="6">
+    <td colspan="4">
       An expanded Section 3.3 Communicating Cybersecurity Requirements with Stakeholders helps users better understand Cyber Supply Chain Risk Management (SCRM), while a new Section 3.4 Buying Decisions highlights use of the Framework in understanding risk associated with commercial off-the-shelf products and services. Additional Cyber SCRM criteria were added to the Implementation Tiers. Finally, a Supply Chain Risk Management Category, including multiple Subcategories, has been added to the Framework Core.
     </td>
   </tr>
