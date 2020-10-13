@@ -92,3 +92,5 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
     </td>
   </tr>
 </table>
+
+### As with Version 1.0, Version 1.1 users are encouraged to customize the Framework to maximize
