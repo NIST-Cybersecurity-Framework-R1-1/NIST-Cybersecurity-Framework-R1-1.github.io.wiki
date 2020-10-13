@@ -30,3 +30,131 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
     </td>
   </tr>
 </table>
+
+<table>
+  <tr>
+    <td colspan="4">
+      Available
+    </td>
+    <td rowspan="2">
+      Processes
+    </td>
+    <td colspan="4">
+      Allocation
+    </td>
+    <td colspan="4">
+      Max
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:red">
+      A
+    </td>
+    <td>
+      B
+    </td>
+    <td>
+      C
+    </td>
+    <td>
+      D
+    </td>
+    <td>
+      A
+    </td>
+    <td>
+      B
+    </td>
+    <td>
+      C
+    </td>
+    <td>
+      D
+    </td>
+    <td>
+      A
+    </td>
+    <td>
+      B
+    </td>
+    <td>
+      C
+    </td>
+    <td>
+      D
+    </td>
+  </tr>
+  <tr>
+    <td>
+      1
+    </td>
+    <td>
+      5
+    </td>
+    <td>
+      2
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      P0
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      1
+    </td>
+    <td>
+      2
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      1
+    </td>
+    <td>
+      2
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4">
+	     Information Protection Processes and Procedures (PR.IP): Security policies (that address purpose, scope, roles, responsibilities, management commitment, and coordination among organizational entities), processes, and procedures are maintained and used to manage protection of information systems and assets.
+    </td>
+    <td>
+      P1
+    </td>
+    <td>
+      1
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      0
+    </td>
+    <td>
+      1
+    </td>
+    <td>
+      7
+    </td>
+    <td>
+      5
+    </td>
+    <td>
+      0
+    </td>
+  </tr>
+</table>
