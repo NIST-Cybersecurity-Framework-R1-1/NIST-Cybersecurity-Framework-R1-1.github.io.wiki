@@ -22,10 +22,10 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
     </td>
   </tr>
   <tr>
-    <td style="background-color:red">
+    <td colspan="4" style="background-color:red">
       A
     </td>
-    <td>
+    <td colspan="10">
       B
     </td>
   </tr>
