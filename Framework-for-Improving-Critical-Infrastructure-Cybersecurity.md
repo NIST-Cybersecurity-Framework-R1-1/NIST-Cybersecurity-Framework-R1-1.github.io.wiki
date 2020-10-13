@@ -14,12 +14,12 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
 
 <table>
   <tr>
-    <td colspan="4">
+    <th colspan="4">
       Update
-    </td>
-    <td colspan="10">
+    </th>
+    <th colspan="10">
       Description of Update
-    </td>
+    </th>
   </tr>
   <tr>
     <td colspan="4" style="background-color:red">
