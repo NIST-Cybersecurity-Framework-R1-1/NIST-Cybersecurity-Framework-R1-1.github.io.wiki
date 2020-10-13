@@ -11,3 +11,22 @@ Version 1.1 is intended to be implemented by first-time and current Framework us
 The following table summarizes the changes made between Version 1.0 and Version 1.1.
 
 Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
+
+<table>
+  <tr>
+    <td colspan="4">
+      Update
+    </td>
+    <td colspan="10">
+      Description of Update
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:red">
+      A
+    </td>
+    <td>
+      B
+    </td>
+  </tr>
+</table>
