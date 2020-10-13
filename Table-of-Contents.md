@@ -1,10 +1,10 @@
 ## Table of Contents
 
-Note to Readers on the Update 
+[Note to Readers on the Update](/)
 
-Acknowledgements 
+[Acknowledgements](/docs/acknowledgements) 
 
-Executive Summary 
+[Executive Summary](/docs/executive-summary) 
 
 1.0 Framework Introduction 
 
