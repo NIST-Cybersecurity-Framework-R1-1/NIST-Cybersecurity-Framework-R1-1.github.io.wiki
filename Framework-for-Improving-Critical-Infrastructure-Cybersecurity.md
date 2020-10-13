@@ -26,7 +26,7 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
       Clarified that terms like “compliance” can be confusing and mean something very different to various Framework stakeholders
     </td>
     <td colspan="25">
-      B
+      Added clarity that the Framework has utility as a structure and language for organizing and expressing compliance with an organization’s own cybersecurity requirements. However, the variety of ways in which the Framework can be used by an organization means that phrases like “compliance with the Framework” can be confusing.
     </td>
   </tr>
 </table>
