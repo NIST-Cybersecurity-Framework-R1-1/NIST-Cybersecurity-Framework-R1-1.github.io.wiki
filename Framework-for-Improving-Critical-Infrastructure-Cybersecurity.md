@@ -14,147 +14,61 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
 
 <table>
   <tr>
-    <th colspan="10">
-      Update
-    </th>
-    <th colspan="25">
-      Description of Update
-    </th>
+    <td>
+
+    </td>
+    <td>
+    
+    </td>
+    <td>
+
+    </td>
+    <td>
+  
+    </td>
+    <td>
+
+    </td>
+    <td>
+
+    </td>
+    <td>
+
+    </td>
+    <td>
+
+    </td>
   </tr>
   <tr>
-    <td colspan="10" style="background-color:red">
+    <td colspan="2" style="font-weight:bold; background-color:#ebebeb">
+      Update
+    </td>
+    <td colspan="6" style="font-weight:bold; background-color:#ebebeb">
+      Description of Update
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
       Clarified that terms like “compliance” can be confusing and mean something very different to various Framework stakeholders
     </td>
-    <td colspan="25">
+    <td colspan="6">
       Added clarity that the Framework has utility as a structure and language for organizing and expressing compliance with an organization’s own cybersecurity requirements. However, the variety of ways in which the Framework can be used by an organization means that phrases like “compliance with the Framework” can be confusing.
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td colspan="4">
-      Available
+    <td colspan="2">
+      A new section on self- assessment
     </td>
-    <td rowspan="2">
-      Processes
-    </td>
-    <td colspan="4">
-      Allocation
-    </td>
-    <td colspan="4">
-      Max
+    <td colspan="6">
+      Added Section 4.0 Self-Assessing Cybersecurity Risk with the Framework to explain how the Framework can be used by organizations to understand and assess their cybersecurity risk, including the use of measurements.
     </td>
   </tr>
   <tr>
-    <td style="background-color:red">
-      A
+    <td colspan="2">
+      Greatly expanded explanation of using Framework for Cyber Supply Chain Risk Management purposes
     </td>
-    <td>
-      B
-    </td>
-    <td>
-      C
-    </td>
-    <td>
-      D
-    </td>
-    <td>
-      A
-    </td>
-    <td>
-      B
-    </td>
-    <td>
-      C
-    </td>
-    <td>
-      D
-    </td>
-    <td>
-      A
-    </td>
-    <td>
-      B
-    </td>
-    <td>
-      C
-    </td>
-    <td>
-      D
-    </td>
-  </tr>
-  <tr>
-    <td>
-      1
-    </td>
-    <td>
-      5
-    </td>
-    <td>
-      2
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      P0
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      1
-    </td>
-    <td>
-      2
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      1
-    </td>
-    <td>
-      2
-    </td>
-  </tr>
-  <tr>
-    <td colspan="4">
-	     Information Protection Processes and Procedures (PR.IP): Security policies (that address purpose, scope, roles, responsibilities, management commitment, and coordination among organizational entities), processes, and procedures are maintained and used to manage protection of information systems and assets.
-    </td>
-    <td>
-      P1
-    </td>
-    <td>
-      1
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      0
-    </td>
-    <td>
-      1
-    </td>
-    <td>
-      7
-    </td>
-    <td>
-      5
-    </td>
-    <td>
-      0
+    <td colspan="6">
+      An expanded Section 3.3 Communicating Cybersecurity Requirements with Stakeholders helps users better understand Cyber Supply Chain Risk Management (SCRM), while a new Section 3.4 Buying Decisions highlights use of the Framework in understanding risk associated with commercial off-the-shelf products and services. Additional Cyber SCRM criteria were added to the Implementation Tiers. Finally, a Supply Chain Risk Management Category, including multiple Subcategories, has been added to the Framework Core.
     </td>
   </tr>
 </table>
