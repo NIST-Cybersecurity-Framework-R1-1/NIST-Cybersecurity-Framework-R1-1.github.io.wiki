@@ -1,0 +1,13 @@
+# Framework for Improving Critical Infrastructure Cybersecurity
+### Version 1. 1
+### National Institute of Standards and Technology
+### April 16, 2018
+
+## Note to Readers on the Update
+Version 1.1 of this Cybersecurity Framework refines, clarifies, and enhances Version 1.0, which was issued in February 2014. It incorporates comments received on the two drafts of Version 1.1.
+
+Version 1.1 is intended to be implemented by first-time and current Framework users. Current users should be able to implement Version 1.1 with minimal or no disruption; compatibility with Version 1.0 has been an explicit objective.
+
+The following table summarizes the changes made between Version 1.0 and Version 1.1.
+
+Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
