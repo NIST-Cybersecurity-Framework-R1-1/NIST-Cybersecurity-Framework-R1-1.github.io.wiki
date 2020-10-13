@@ -23,7 +23,7 @@ Table NTR- 1 - Summary of changes between Framework Version 1.0 and Version 1.1.
   </tr>
   <tr>
     <td colspan="10" style="background-color:red">
-      A
+      Clarified that terms like “compliance” can be confusing and mean something very different to various Framework stakeholders
     </td>
     <td colspan="25">
       B
