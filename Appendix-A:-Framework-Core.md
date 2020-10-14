@@ -32,22 +32,22 @@ Additional supporting material, including Informative References, relating to th
     </td>
   </tr>
   <tr>
-    <td>
-Function Unique Identifier
+    <td style="background-color:#092580">
+<span style="color:#ffffff">Function Unique Identifier</span>
     </td>
-    <td>
-Function
+    <td style="background-color:#092580">
+<span style="color:#ffffff">Function</span>
     </td>
-    <td>
-Category Unique Identifier
+    <td style="background-color:#092580">
+<span style="color:#ffffff">Category Unique Identifier</span>
     </td>
-    <td colspan="3">
-Category
+    <td colspan="3" style="background-color:#092580">
+<span style="color:#ffffff">Category</span>
     </td>
   </tr>
   <tr>
-    <td rowspan="6">
-ID
+    <td rowspan="6" style="background-color:#0c43f5">
+<span style="color:#ffffff">ID</span>
     </td>
     <td rowspan="6">
 Identify
@@ -65,6 +65,267 @@ ID.BE
     </td>
     <td colspan="3">
 Business Environment
+    </td>
+  </tr>
+  <tr>
+    <td>
+ID.GV
+    </td>
+    <td colspan="3">
+Governance
+    </td>
+  </tr>
+  <tr>
+    <td>
+ID.RA
+    </td>
+    <td colspan="3">
+Risk Assessment
+    </td>
+  </tr>
+  <tr>
+    <td>
+ID.RM
+    </td>
+    <td colspan="3">
+Risk Management Strategy
+    </td>
+  </tr>
+  <tr>
+    <td>
+ID.SC
+    </td>
+    <td colspan="3">
+Supply Chain Risk Management
+    </td>
+  </tr>
+  <tr>
+    <td rowspan="6" style="background-color:#5f0d85">
+<span style="color:#ffffff">PR</span>
+    </td>
+    <td rowspan="6">
+Protect
+    </td>
+    <td>
+PR.AC
+    </td>
+    <td colspan="3">
+Identity Management and Access Control
+    </td>
+  </tr>
+  <tr>
+    <td>
+PR.AT
+    </td>
+    <td colspan="3">
+Awareness and Training
+    </td>
+  </tr>
+  <tr>
+    <td>
+PR.DS
+    </td>
+    <td colspan="3">
+Data Security
+    </td>
+  </tr>
+  <tr>
+    <td>
+PR.IP
+    </td>
+    <td colspan="3">
+Information Protection Processes and Procedures
+    </td>
+  </tr>
+  <tr>
+    <td>
+PR.MA
+    </td>
+    <td colspan="3">
+Maintenance
+    </td>
+  </tr>
+  <tr>
+    <td>
+PR.PT
+    </td>
+    <td colspan="3">
+Protective Technology
+    </td>
+  </tr>
+  <tr>
+    <td rowspan="3" style="background-color:#fffc45">
+<span style="color:#000000">DE</span>
+    </td>
+    <td rowspan="6">
+Detect
+    </td>
+    <td>
+DE.AE
+    </td>
+    <td colspan="3">
+Anomalies and Events
+    </td>
+  </tr>
+  <tr>
+    <td>
+DE.CM
+    </td>
+    <td colspan="3">
+Security Continuous Monitoring
+    </td>
+  </tr>
+  <tr>
+    <td>
+DE.DP
+    </td>
+    <td colspan="3">
+Detection Processes
+    </td>
+  </tr>
+  <tr>
+    <td rowspan="5" style="background-color:#f54040">
+<span style="color:#000000">RS</span>
+    </td>
+    <td rowspan="6">
+Respond
+    </td>
+    <td>
+RS.RP
+    </td>
+    <td colspan="3">
+Response Planning
+    </td>
+  </tr>
+  <tr>
+    <td>
+RS.CO
+    </td>
+    <td colspan="3">
+Communications
+    </td>
+  </tr>
+  <tr>
+    <td>
+RS.AN
+    </td>
+    <td colspan="3">
+Analysis
+    </td>
+  </tr>
+  <tr>
+    <td>
+RS.MI
+    </td>
+    <td colspan="3">
+Mitigation
+    </td>
+  </tr>
+  <tr>
+    <td>
+RS.IM
+    </td>
+    <td colspan="3">
+Improvements
+    </td>
+  </tr>
+  <tr>
+    <td rowspan="3" style="background-color:#299630">
+<span style="color:#000000">RC</span>
+    </td>
+    <td rowspan="6">
+Recover
+    </td>
+    <td>
+RC.RP
+    </td>
+    <td colspan="3">
+Recovery Planning
+    </td>
+  </tr>
+  <tr>
+    <td>
+RC.IM
+    </td>
+    <td colspan="3">
+Improvements
+    </td>
+  </tr>
+  <tr>
+    <td>
+RC.CO
+    </td>
+    <td colspan="3">
+Communications
+    </td>
+  </tr>
+</table>
+
+###### Table 2: Framework Core
+<table>
+  <tr>
+    <td>
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+    <td>
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#292c85">
+<span style="color:#ffffff">Function</span>
+    </td>
+    <td colspan="2" style="background-color:#292c85">
+<span style="color:#ffffff">Category</span>
+    </td>
+    <td colspan="2" style="background-color:#292c85">
+<span style="color:#ffffff">Subcategory</span>
+    </td>
+    <td colspan="3" style="background-color:#292c85">
+<span style="color:#ffffff">Informative References</span>
+    </td>
+  </tr>
+  <tr>
+    <td rowspan="6" style="background-color:#2c6fc7">
+<span style="color:#ffffff">IDENTIFY (ID)</span>
+    </td>
+    <td colspan="2" rowspan="6">
+<span style="font-weight:bold">Asset Management (ID.AM):</span>
+The data, personnel, devices, systems, and facilities that enable the organization to achieve business purposes are identified and managed consistent with their relative importance to organizational objectives and the organization’s risk strategy.
+    </td>
+    <td colspan="2">
+<span style="font-weight:bold">ID.AM-1:</span> Physical devices and systems within the organization are inventoried
+    </td>
+    <td colspan="3">
+<span style="font-weight:bold">CIS CSC</span> 1<br>
+<span style="font-weight:bold">COBIT 5</span> BAI09.01, BAI09.02<br>
+<span style="font-weight:bold">ISA 62443-2-1:2009</span> 4.2.3.4<br>
+<span style="font-weight:bold">ISA 62443-3-3:2013</span> SR 7.8<br>
+<span style="font-weight:bold">ISO/IEC 27001:2013</span> A.8.1.1, A.8.1.2<br> 
+<span style="font-weight:bold">NIST SP 800-53 Rev. 4</span> CM-8, PM-5<br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+<span style="font-weight:bold">ID.AM-2:</span> Software platforms and applications within the organization are inventoried
+    </td>
+    <td colspan="3">
+<span style="font-weight:bold">CIS CSC</span> 2<br>
+<span style="font-weight:bold">COBIT 5</span> BAI09.01, BAI09.02, BAI09.05<br>
+<span style="font-weight:bold">ISA 62443-2-1:2009</span> 4.2.3.4<br>
+<span style="font-weight:bold">ISA 62443-3-3:2013</span> SR 7.8<br>
+<span style="font-weight:bold">ISO/IEC 27001:2013</span> A.8.1.1, A.8.1.2, A.12.5.1 
+<span style="font-weight:bold">NIST SP 800-53 Rev. 4</span> CM-8, PM-5<br>
     </td>
   </tr>
 </table>
