@@ -45,4 +45,26 @@ Category Unique Identifier
 Category
     </td>
   </tr>
+  <tr>
+    <td rowspan="6">
+ID
+    </td>
+    <td rowspan="6">
+Identify
+    </td>
+    <td>
+ID.AM
+    </td>
+    <td colspan="3">
+Asset Management
+    </td>
+  </tr>
+  <tr>
+    <td>
+ID.BE
+    </td>
+    <td colspan="3">
+Business Environment
+    </td>
+  </tr>
 </table>
