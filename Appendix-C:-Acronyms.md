@@ -1,7 +1,6 @@
 ## Appendix C: Acronyms
 This appendix defines selected acronyms used in the publication.
 
-###### Table 3: Framework Glossary
 <table>
   <tr>
     <td>
