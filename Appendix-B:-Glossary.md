@@ -167,4 +167,44 @@ Develop and implement the appropriate activities to maintain plans for resilienc
 Develop and implement the appropriate activities to take action regarding a detected cybersecurity event.
     </td>
   </tr>
+  <tr>
+    <td style="">
+<span style="font-weight:bold">Risk</span>
+    </td>
+    <td colspan="4" style="">
+A measure of the extent to which an entity is threatened by a potential circumstance or event, and typically a function of: (i) the adverse impacts that would arise if the circumstance or event occurs; and (ii) the likelihood of occurrence.
+    </td>
+  </tr>
+  <tr>
+    <td style="">
+<span style="font-weight:bold">Risk Management</span>
+    </td>
+    <td colspan="4" style="">
+The process of identifying, assessing, and responding to risk.
+    </td>
+  </tr>
+  <tr>
+    <td style="">
+<span style="font-weight:bold">Subcategory</span>
+    </td>
+    <td colspan="4" style="">
+The subdivision of a Category into specific outcomes of technical and/or management activities. Examples of Subcategories include “External information systems are catalogued,” “Data-at-rest is protected,” and “Notifications from detection systems are investigated.”
+    </td>
+  </tr>
+  <tr>
+    <td style="">
+<span style="font-weight:bold">Supplier</span>
+    </td>
+    <td colspan="4" style="">
+Product and service providers used for an organization’s internal purposes (e.g., IT infrastructure) or integrated into the products of services provided to that organization’s Buyers.
+    </td>
+  </tr>
+  <tr>
+    <td style="">
+<span style="font-weight:bold">Taxonomy</span>
+    </td>
+    <td colspan="4" style="">
+A scheme of classification.
+    </td>
+  </tr>
 </table>
